@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Art Gallery</title>
+
+
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+  <!-- <div class="background_menu"> -->
+  <div id="menu">
+    <div id="img_container">
+      <div id="starry_night_bg"></div>
+    </div>
+    <div class="content_container">
+      <div id="content">
+        <div class="title">
+          
+          <h1>3D Art Gallery</h1>
+        </div>
+        <div>
+          <p>This is an interactive 3D gallery.</p>
+          <p>Made with luv & 3JS</p>
+        </div>
+        <div>
+          <p class="instructions">Instructions</p>
+          <p>Arrow keys or WASD</p>
+          <p>Look around with the mouse</p>
+        </div>
+        <div id="play_button">
+          <p>EXPLORE THE ART</p>
+        </div>
+        <div id="about_button_container">
+          <button id="about_button">ABOUT</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- </div> -->
+
+  <div id="about-overlay">
+    <button id="close-about">X</button>
+    <h1>About the 3D Art Gallery</h1>
+    <p>
+      Welcome to the virtual 3D Art Gallery. There you can navigate through
+      the masterpiece of art.
+    </p>
+    <p>
+      Feel free to explore and engage with the artworks. The gallery is best
+      experienced in full-screen mode. For optimal navigation, use the arrow
+      keys or the W, A, S, and D keys. You can also use your mouse to change
+      the viewing direction. Additional information about the artworks will
+      appear on your screen as you approach them.
+    </p>
+  </div>
+
+  <div id="info-panel">
+    <div id="info-header">
+      <h3>Controls</h3>
+      <button id="toggle-info">Hide</button>
+    </div>
+    <div id="info-content">
+      <p><b>W/A/S/D:</b> Move around</p>
+      <p><b>Mouse:</b> Look around</p>
+      <p><b>Space:</b> Toggle pointer lock</p>
+      <p><b>M:</b> Show Menu</p>
+      <p><b>Enter:</b> Start exploration</p>
+      <p><b>Esc:</b> Stop exploration</p>
+      <p><b>G:</b> Start audio guide</p>
+      <p><b>P:</b> Stop audio guide</p>
+    </div>
+
+  </div>
+  <div id="audio_controls">
+    <button id="start_audio">Start Audio Guide</button>
+    <button id="stop_audio">Stop Audio Guide</button>
+  </div>
+
+  <div id="painting-info"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
