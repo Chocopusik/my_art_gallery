@@ -18,7 +18,7 @@ const floor = createFloor(scene);
 const ceiling = createCeiling(scene,textureLoader);
 const walls = createWalls(scene,textureLoader);
 const paintings = createPaintings(scene);
-//const light = setupLighting(scene,paintings);
+const light = setupLighting(scene,paintings);
 
 createBoundingBoxes(walls);
 createBoundingBoxes(paintings);

@@ -18,7 +18,7 @@ export function createPaintings(scene) {
     painting.userData = {
       type: 'painting', 
       info: data.info, 
-      url: data.info.link
+      // url: data.info.link
     };
 
     painting.castShadow = true; 
